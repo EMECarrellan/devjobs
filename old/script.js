@@ -30,7 +30,7 @@ if (container) {
                         <small>${job.empresa} | ${job.ubicacion}</small>
                         <p>${job.descripcion}</p>
                     </div>
-                    <button class="button-apply-job" class="button-apply-job">Aplicar</button>
+                    <button class="button-apply-job">Aplicar</button>
                 `
                 container.appendChild(article);
             })

@@ -22,9 +22,13 @@ function App() {
   const [currentPage, setCurrentPage] = useState(1);
 
   const jobsFilteredByFilters = jobsData.filter(job => {
-    console.log(filters.modalidad);
+    let tech = Array.isArray(job.data.technology) ? job.data.technology : [job.data.technology];
+    tech = tech.map(t => t.toLowerCase().trim());
+    
     return (
-      (filters.modalidad === '' || job.data.modalidad === filters.modalidad)
+      (filters.modalidad === '' || job.data.modalidad === filters.modalidad) &&
+      (filters.experiencia === '' || job.data.nivel === filters.experiencia) &&
+      (filters.technology === '' || tech.includes(filters.technology))
     )
   })
 

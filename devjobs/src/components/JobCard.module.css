@@ -1,0 +1,65 @@
+article {
+    display: flex;
+}
+.jobCard {
+    background: none;
+    box-shadow: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--border);
+    margin: 0;
+
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 1rem;
+
+    small {
+    font-size: .875rem;
+    opacity: .75;
+    }
+
+    p {
+      margin-top: .5rem;
+    }
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+    .isHidden {
+      display: none;
+    }
+
+.job-offer {
+  max-width: 800px;
+  background: none;
+  padding: 0;
+  margin: auto;
+
+  nav {
+    margin: 2rem 0;
+  }
+}
+
+  .job-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+
+    h3 {
+      margin-bottom: 1rem;
+    }
+
+    p, ul {
+      margin-bottom: 2rem;
+    }
+
+    > div {
+      display: flex;
+      width: 100%;
+      margin: 0;
+      justify-content: flex-end;
+    }
+  }
